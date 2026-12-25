@@ -1,6 +1,6 @@
 @import "font/icon/iconfont.css";
 @import "css/transition.css";
-html,body{
+html,body{ 
     font:12px Arial,"微软雅黑";
     margin: 0;
     padding: 0;
